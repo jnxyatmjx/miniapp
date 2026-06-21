@@ -1,0 +1,22 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "showmeyyhou",
+	"pages_build_output_dir": "./frontend/dist",
+	"compatibility_date": "2026-06-18",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"vars": {
+		"MOCK_AUTH": "false",
+		"MOCK_PAID": "false",
+		"INTERNAL_QUERY_URL": ""
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "miniappdb",
+			"database_id": "47366238-3526-4cb8-a13f-27d24567ffd3",
+			"remote": true
+		}
+	]
+}
