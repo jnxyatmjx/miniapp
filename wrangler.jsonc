@@ -1,6 +1,6 @@
 {
 	"$schema": "./node_modules/wrangler/config-schema.json",
-	"name": "showmeyyhou",
+	"name": "xihai",
 	"pages_build_output_dir": "./frontend/dist",
 	"compatibility_date": "2026-06-18",
 	"compatibility_flags": [
